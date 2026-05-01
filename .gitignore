@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+logs/*.log
+!logs/sample_market_order.log
+!logs/sample_limit_order.log
